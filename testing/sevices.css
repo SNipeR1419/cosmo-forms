@@ -1,0 +1,105 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* PAGE */
+body {
+  min-height: 100vh;
+  background-color: #FCF7FF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 60px;
+}
+
+/* TITLE */
+h1 {
+  font-size: 42px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* FORM (NO BOX, JUST WIDTH CONTROL) */
+form {
+  width: 100%;
+  max-width: 600px;
+}
+
+/* OPTIONS */
+.container {
+  display: block;
+  position: relative;
+  padding-left: 60px;
+  margin-bottom: 35px;
+  cursor: pointer;
+  font-size: 26px;
+}
+
+/* HIDE DEFAULT */
+.container input {
+  position: absolute;
+  opacity: 0;
+}
+
+/* CUSTOM CHECKBOX */
+.checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 36px;
+  width: 36px;
+  background-color: #e5e7eb;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+/* HOVER */
+.container:hover input ~ .checkmark {
+  background-color: #cbd5f5;
+}
+
+/* CHECKED */
+.container input:checked ~ .checkmark {
+  background-color: #333;
+}
+
+/* CHECK ICON */
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+.container input:checked ~ .checkmark:after {
+  display: block;
+}
+
+.container .checkmark:after {
+  left: 13px;
+  top: 7px;
+  width: 8px;
+  height: 16px;
+  border: solid rgb(255, 255, 255);
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg);
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border: none;
+  border-radius: 2px;
+  background:#7C90DB;;
+  color: rgb(255, 255, 255);
+  font-size: 28px;
+  cursor: pointer;
+  transition: 0.3s;
+  height: 55px;
+ 
+}

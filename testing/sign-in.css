@@ -1,0 +1,114 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* PAGE */
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+  background-color: #FCF7FF;
+  color: #333;
+  text-align: center;
+}
+
+/* MAIN CONTENT SPACING */
+h1 {
+  margin-top: 50px;
+  font-size: 2.5rem;
+}
+
+p {
+  max-width: 700px;
+  margin: 15px auto 40px auto;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+/* BUTTON GROUP */
+#btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 60px;
+}
+
+/* BUTTON BASE */
+#btn-group button {
+  padding: 20px 40px;
+  font-size: 20px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  background:#FD87DF;
+  font-weight: bold;
+  transition: all 0.25s ease;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+input[type=submit]:hover {
+  transform: scale(1.05);
+  background: #7C90DB;
+}
+
+.form-box {
+  max-width: 600px;
+  margin: 0 auto 50px auto;
+  padding: 0 20px;
+}
+
+
+label {display: block;}
+
+input[type=text], select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 4px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+input{
+  width: 100%;
+  background-color: #d8ced5;
+  color: rgb(15, 13, 13);
+  padding: 14px;
+  margin-top: 25px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.error-text,
+.errorlist {
+  display: block;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  color: red;
+}
+ label {
+  margin-top: 20px;
+ }
+
+ .date{
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 4px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+ }
